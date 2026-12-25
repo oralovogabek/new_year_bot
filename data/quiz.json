@@ -1,0 +1,608 @@
+{
+  "uz": [
+    {
+      "question": "Yangi yil qaysi sanada boshlanadi?",
+      "options": [
+        "1-yanvar",
+        "25-dekabr",
+        "14-yanvar",
+        "1-mart"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Qaysi faslda Yangi yil nishonlanadi?",
+      "options": [
+        "Bahor",
+        "Yoz",
+        "Qish",
+        "Kuz"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Qorboboning yordamchisi kim?",
+      "options": [
+        "Zumrad",
+        "Qorqiz",
+        "Malika",
+        "Pari"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Yangi yil daraxti odatda nima bilan bezatiladi?",
+      "options": [
+        "Barg",
+        "O‘yinchoq va chiroqlar",
+        "Meva",
+        "Kitob"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Bir yilda nechta oy bor?",
+      "options": [
+        "10",
+        "11",
+        "12",
+        "13"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Dekabrdan keyin qaysi oy keladi?",
+      "options": [
+        "Yanvar",
+        "Fevral",
+        "Mart",
+        "Noyabr"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Qishda yog‘adigan muz kristallari nima deyiladi?",
+      "options": [
+        "Yomg‘ir",
+        "Qor",
+        "Shudring",
+        "Tuman"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Yangi yil arafasi qaysi oyda?",
+      "options": [
+        "Oktyabr",
+        "Noyabr",
+        "Dekabr",
+        "Yanvar"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Haftada nechta kun bor?",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Qor odatda qanday rangda ko‘rinadi?",
+      "options": [
+        "Yashil",
+        "Oq",
+        "Qizil",
+        "Qora"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Yangi yil tabrigi nima uchun aytiladi?",
+      "options": [
+        "Xayrlashish",
+        "Yaxshi tilak bildirish",
+        "Dars qilish",
+        "Sayohat"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Qaysi biri qishki kiyim?",
+      "options": [
+        "Mayka",
+        "Sharf",
+        "Shortik",
+        "Sandal"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Soat 00:00 nimani bildiradi?",
+      "options": [
+        "Tushlik",
+        "Yarim tun",
+        "Tonggi 6",
+        "Kechki 8"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Yil nechta fasldan iborat?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Qaysi ichimlik issiq holda ichiladi?",
+      "options": [
+        "Muzli suv",
+        "Choy",
+        "Muzqaymoq",
+        "Limonad"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Qish oylaridan biri qaysi?",
+      "options": [
+        "Iyul",
+        "Aprel",
+        "Yanvar",
+        "Sentabr"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Qorbobo odatda nima olib keladi?",
+      "options": [
+        "Sovg‘a",
+        "Darslik",
+        "Sabzavot",
+        "Gul urug‘i"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Yangi yil bezagida ko‘p ishlatiladigan daraxt?",
+      "options": [
+        "Kaktus",
+        "Archa",
+        "Palma",
+        "Olma"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Bir sutkada necha soat bor?",
+      "options": [
+        "12",
+        "18",
+        "24",
+        "30"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Yangi yil tilagida ko‘pincha nima tilanadi?",
+      "options": [
+        "Omad va sog‘lik",
+        "Uy vazifasi",
+        "Yomg‘ir",
+        "Tanaffus"
+      ],
+      "answer": 0
+    }
+  ],
+  "ru": [
+    {
+      "question": "Когда начинается Новый год?",
+      "options": [
+        "1 января",
+        "25 декабря",
+        "14 января",
+        "1 марта"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "В какое время года отмечают Новый год?",
+      "options": [
+        "Весной",
+        "Летом",
+        "Зимой",
+        "Осенью"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Как зовут помощницу Деда Мороза?",
+      "options": [
+        "Золушка",
+        "Снегурочка",
+        "Мальвина",
+        "Фея"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Чем украшают новогоднюю ёлку?",
+      "options": [
+        "Листьями",
+        "Игрушками и огнями",
+        "Книгами",
+        "Овощами"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Сколько месяцев в году?",
+      "options": [
+        "10",
+        "11",
+        "12",
+        "13"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Какой месяц идёт после декабря?",
+      "options": [
+        "Январь",
+        "Февраль",
+        "Март",
+        "Ноябрь"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Как называются ледяные кристаллы, падающие зимой?",
+      "options": [
+        "Дождь",
+        "Снег",
+        "Роса",
+        "Туман"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "В каком месяце канун Нового года?",
+      "options": [
+        "Октябре",
+        "Ноябре",
+        "Декабре",
+        "Январе"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Сколько дней в неделе?",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Какого цвета обычно выглядит снег?",
+      "options": [
+        "Зелёный",
+        "Белый",
+        "Красный",
+        "Чёрный"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Для чего дарят новогодние поздравления?",
+      "options": [
+        "Попрощаться",
+        "Пожелать хорошего",
+        "Учиться",
+        "Работать"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Что относится к зимней одежде?",
+      "options": [
+        "Футболка",
+        "Шарф",
+        "Шорты",
+        "Сандалии"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Что означает 00:00?",
+      "options": [
+        "Полдень",
+        "Полночь",
+        "Шесть утра",
+        "Восемь вечера"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Сколько времён года?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Какой напиток часто пьют горячим?",
+      "options": [
+        "Ледяная вода",
+        "Чай",
+        "Мороженое",
+        "Лимонад"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Какой месяц зимний?",
+      "options": [
+        "Июль",
+        "Апрель",
+        "Январь",
+        "Сентябрь"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Что обычно приносит Дед Мороз?",
+      "options": [
+        "Подарки",
+        "Учебники",
+        "Овощи",
+        "Семена"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Какое дерево часто украшают на Новый год?",
+      "options": [
+        "Кактус",
+        "Ель",
+        "Пальма",
+        "Яблоня"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Сколько часов в сутках?",
+      "options": [
+        "12",
+        "18",
+        "24",
+        "30"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Что часто желают на Новый год?",
+      "options": [
+        "Удачи и здоровья",
+        "Домашних заданий",
+        "Дождя",
+        "Перемены"
+      ],
+      "answer": 0
+    }
+  ],
+  "en": [
+    {
+      "question": "When does the New Year begin?",
+      "options": [
+        "January 1",
+        "December 25",
+        "January 14",
+        "March 1"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "In which season is New Year celebrated?",
+      "options": [
+        "Spring",
+        "Summer",
+        "Winter",
+        "Autumn"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Who is Santa's helper in many local traditions?",
+      "options": [
+        "Cinderella",
+        "Snow Maiden",
+        "Malvina",
+        "Fairy"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What is commonly used to decorate a New Year tree?",
+      "options": [
+        "Leaves",
+        "Ornaments and lights",
+        "Books",
+        "Fruit"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "How many months are in a year?",
+      "options": [
+        "10",
+        "11",
+        "12",
+        "13"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Which month comes after December?",
+      "options": [
+        "January",
+        "February",
+        "March",
+        "November"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "What are frozen crystals falling in winter called?",
+      "options": [
+        "Rain",
+        "Snow",
+        "Dew",
+        "Fog"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "In which month is New Year's Eve?",
+      "options": [
+        "October",
+        "November",
+        "December",
+        "January"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "How many days are in a week?",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "What color does snow usually appear?",
+      "options": [
+        "Green",
+        "White",
+        "Red",
+        "Black"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Why do people send New Year greetings?",
+      "options": [
+        "To say goodbye",
+        "To share good wishes",
+        "To study",
+        "To travel"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Which is winter clothing?",
+      "options": [
+        "T-shirt",
+        "Scarf",
+        "Shorts",
+        "Sandals"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What does 00:00 mean?",
+      "options": [
+        "Noon",
+        "Midnight",
+        "6 a.m.",
+        "8 p.m."
+      ],
+      "answer": 1
+    },
+    {
+      "question": "How many seasons are there?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Which drink is often served hot?",
+      "options": [
+        "Iced water",
+        "Tea",
+        "Ice cream",
+        "Lemonade"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Which is a winter month?",
+      "options": [
+        "July",
+        "April",
+        "January",
+        "September"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "What does Santa often bring?",
+      "options": [
+        "Gifts",
+        "Textbooks",
+        "Vegetables",
+        "Seeds"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Which tree is often decorated for New Year?",
+      "options": [
+        "Cactus",
+        "Fir tree",
+        "Palm",
+        "Apple tree"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "How many hours are in a day?",
+      "options": [
+        "12",
+        "18",
+        "24",
+        "30"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "What do people often wish for at New Year?",
+      "options": [
+        "Luck and health",
+        "Homework",
+        "Rain",
+        "A break"
+      ],
+      "answer": 0
+    }
+  ]
+}

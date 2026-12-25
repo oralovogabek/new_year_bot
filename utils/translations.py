@@ -1,0 +1,72 @@
+TEXT = {
+"uz": {
+"welcome":"🎄 <b>NEW YEAR BOT</b> ga xush kelibsiz!\n\nYangi yil kayfiyatini biz bilan his qiling!",
+"greetings":"🎅 Yangi yil tabriklari","countdown":"⏳ Countdown","gifts":"🎁 Sovg‘a g‘oyalari",
+"quiz":"🎮 Yangi yil testi","santa":"🎅 Secret Santa","wishes":"🌟 Random tilaklar",
+"facts":"❄️ Qishki faktlar","language":"🌍 Tilni o‘zgartirish","about":"ℹ️ Bot haqida",
+"back":"⬅️ Orqaga","choose_lang":"🌍 Tilni tanlang:","language_saved":"✅ Til muvaffaqiyatli o‘zgartirildi.",
+"about_text":"🎄 NEW YEAR BOT — tabriklar, o‘yinlar, sovg‘a g‘oyalari va bayram kayfiyati bir joyda!",
+"categories":"Kategoriyani tanlang:","next":"🔄 Boshqa","copy":"📋 Matnni ko‘rish",
+"countdown_text":"🎆 Keyingi Yangi yilgacha:\n\n<b>{days}</b> kun  <b>{hours}</b> soat\n<b>{minutes}</b> daqiqa  <b>{seconds}</b> soniya",
+"gift_for":"Kim uchun sovg‘a kerak?","random":"🎲 Tasodifiy tanlash","quiz_start":"Testni boshlash 🎮",
+"question":"Savol {n}/{total}\n\n{q}","correct":"✅ To‘g‘ri!","wrong":"❌ Noto‘g‘ri. To‘g‘ri javob: {answer}",
+"quiz_done":"🏆 Test tugadi!\nNatijangiz: {score}/{total}","again":"🔁 Qayta o‘ynash",
+"wish":"🌟 Siz uchun tilak:\n\n{value}","fact":"❄️ Qiziqarli fakt:\n\n{value}",
+"santa_menu":"Secret Santa:\n/create_santa — guruh yaratish\n/join_santa ID — guruhga qo‘shilish\n/draw_santa ID — qur’a tashlash (tashkilotchi)",
+"santa_name":"Guruh nomini yuboring:","santa_created":"✅ Guruh yaratildi! ID: <code>{id}</code>\nDo‘stlaringizga /join_santa {id} yuboring.",
+"santa_joined":"🎁 Siz guruhga qo‘shildingiz!","santa_drawn":"🎅 Sizga sovg‘a olishingiz kerak bo‘lgan ishtirokchi: <b>{name}</b>",
+"admin_only":"⛔ Bu bo‘lim faqat admin uchun.","admin":"🛠 Admin panel","stats":"📊 Statistika","users":"👥 Foydalanuvchilar",
+"broadcast":"📢 Xabar yuborish","add_greeting":"🎅 Tabrik qo‘shish","add_gift":"🎁 Sovg‘a qo‘shish","delete":"🗑 Kontentni o‘chirish",
+"send_text":"Yuboriladigan matnni yuboring:","confirm":"Yuborishni tasdiqlaysizmi?","sent":"Yakunlandi. Yuborildi: {ok}, xato: {bad}",
+"invalid":"Noto‘g‘ri format. Qayta urinib ko‘ring.","admin_help":"Admin buyruqlari:\n/admin — panel\n/block ID — bloklash\n/unblock ID — blokdan chiqarish",
+"not_found":"Ma’lumot topilmadi.","joined":"Siz ro‘yxatdan o‘tdingiz."
+},
+"ru": {
+"welcome":"🎄 Добро пожаловать в <b>NEW YEAR BOT</b>!\n\nПочувствуйте атмосферу Нового года вместе с нами!",
+"greetings":"🎅 Поздравления","countdown":"⏳ Обратный отсчёт","gifts":"🎁 Идеи подарков",
+"quiz":"🎮 Новогодняя викторина","santa":"🎅 Тайный Санта","wishes":"🌟 Случайное пожелание",
+"facts":"❄️ Зимние факты","language":"🌍 Изменить язык","about":"ℹ️ О боте",
+"back":"⬅️ Назад","choose_lang":"🌍 Выберите язык:","language_saved":"✅ Язык успешно изменён.",
+"about_text":"🎄 NEW YEAR BOT — поздравления, игры, идеи подарков и праздничное настроение!",
+"categories":"Выберите категорию:","next":"🔄 Ещё","copy":"📋 Показать текст",
+"countdown_text":"🎆 До Нового года:\n\n<b>{days}</b> дн. <b>{hours}</b> ч.\n<b>{minutes}</b> мин. <b>{seconds}</b> сек.",
+"gift_for":"Для кого нужен подарок?","random":"🎲 Случайный выбор","quiz_start":"Начать викторину 🎮",
+"question":"Вопрос {n}/{total}\n\n{q}","correct":"✅ Верно!","wrong":"❌ Неверно. Правильный ответ: {answer}",
+"quiz_done":"🏆 Викторина завершена!\nВаш результат: {score}/{total}","again":"🔁 Играть снова",
+"wish":"🌟 Ваше пожелание:\n\n{value}","fact":"❄️ Интересный факт:\n\n{value}",
+"santa_menu":"Тайный Санта:\n/create_santa — создать группу\n/join_santa ID — вступить\n/draw_santa ID — жеребьёвка (организатор)",
+"santa_name":"Отправьте название группы:","santa_created":"✅ Группа создана! ID: <code>{id}</code>\nОтправьте друзьям /join_santa {id}.",
+"santa_joined":"🎁 Вы присоединились к группе!","santa_drawn":"🎅 Вы дарите подарок участнику: <b>{name}</b>",
+"admin_only":"⛔ Только для администратора.","admin":"🛠 Панель администратора","stats":"📊 Статистика","users":"👥 Пользователи",
+"broadcast":"📢 Рассылка","add_greeting":"🎅 Добавить поздравление","add_gift":"🎁 Добавить подарок","delete":"🗑 Удалить контент",
+"send_text":"Отправьте текст рассылки:","confirm":"Подтвердить отправку?","sent":"Готово. Отправлено: {ok}, ошибок: {bad}",
+"invalid":"Неверный формат. Попробуйте ещё раз.","admin_help":"Команды администратора:\n/admin — панель\n/block ID — блокировка\n/unblock ID — разблокировка",
+"not_found":"Данные не найдены.","joined":"Вы зарегистрированы."
+},
+"en": {
+"welcome":"🎄 Welcome to <b>NEW YEAR BOT</b>!\n\nFeel the New Year spirit with us!",
+"greetings":"🎅 Greetings","countdown":"⏳ Countdown","gifts":"🎁 Gift ideas",
+"quiz":"🎮 New Year quiz","santa":"🎅 Secret Santa","wishes":"🌟 Random wishes",
+"facts":"❄️ Winter facts","language":"🌍 Change language","about":"ℹ️ About",
+"back":"⬅️ Back","choose_lang":"🌍 Choose your language:","language_saved":"✅ Language changed successfully.",
+"about_text":"🎄 NEW YEAR BOT — greetings, games, gift ideas and holiday spirit in one place!",
+"categories":"Choose a category:","next":"🔄 Another","copy":"📋 Show text",
+"countdown_text":"🎆 Time until New Year:\n\n<b>{days}</b> days  <b>{hours}</b> hours\n<b>{minutes}</b> minutes  <b>{seconds}</b> seconds",
+"gift_for":"Who is the gift for?","random":"🎲 Random idea","quiz_start":"Start quiz 🎮",
+"question":"Question {n}/{total}\n\n{q}","correct":"✅ Correct!","wrong":"❌ Incorrect. Correct answer: {answer}",
+"quiz_done":"🏆 Quiz finished!\nYour score: {score}/{total}","again":"🔁 Play again",
+"wish":"🌟 Your wish:\n\n{value}","fact":"❄️ Fun fact:\n\n{value}",
+"santa_menu":"Secret Santa:\n/create_santa — create a group\n/join_santa ID — join a group\n/draw_santa ID — draw (organizer)",
+"santa_name":"Send the group name:","santa_created":"✅ Group created! ID: <code>{id}</code>\nInvite friends with /join_santa {id}.",
+"santa_joined":"🎁 You joined the group!","santa_drawn":"🎅 You should give a gift to: <b>{name}</b>",
+"admin_only":"⛔ Admin only.","admin":"🛠 Admin panel","stats":"📊 Statistics","users":"👥 Users",
+"broadcast":"📢 Broadcast","add_greeting":"🎅 Add greeting","add_gift":"🎁 Add gift","delete":"🗑 Delete content",
+"send_text":"Send the message text:","confirm":"Confirm broadcast?","sent":"Finished. Sent: {ok}, failed: {bad}",
+"invalid":"Invalid format. Please try again.","admin_help":"Admin commands:\n/admin — panel\n/block ID — block\n/unblock ID — unblock",
+"not_found":"No data found.","joined":"You are registered."
+}
+}
+
+def tr(lang, key, **kwargs):
+    lang = lang if lang in TEXT else "uz"
+    return TEXT[lang].get(key, TEXT["uz"].get(key, key)).format(**kwargs)

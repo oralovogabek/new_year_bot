@@ -1,0 +1,230 @@
+{
+  "father": {
+    "uz": [
+      "Hamyon",
+      "Qo‘l soati",
+      "Kitob",
+      "Termos",
+      "Issiq sharf",
+      "Sifatli ruchka",
+      "Stol chirog‘i",
+      "Qahva to‘plami",
+      "Sport aksessuari",
+      "Fotoalbom"
+    ],
+    "ru": [
+      "Кошелёк",
+      "Наручные часы",
+      "Книга",
+      "Термос",
+      "Тёплый шарф",
+      "Красивая ручка",
+      "Настольная лампа",
+      "Набор кофе",
+      "Спортивный аксессуар",
+      "Фотоальбом"
+    ],
+    "en": [
+      "Wallet",
+      "Wristwatch",
+      "Book",
+      "Thermos",
+      "Warm scarf",
+      "Quality pen",
+      "Desk lamp",
+      "Coffee set",
+      "Sports accessory",
+      "Photo album"
+    ]
+  },
+  "mother": {
+    "uz": [
+      "Gul va tabriknoma",
+      "Ro‘mol",
+      "Kitob",
+      "Choy to‘plami",
+      "Xushbo‘y sham",
+      "Foto ramka",
+      "Issiq pled",
+      "Oshxona aksessuari",
+      "Guldon",
+      "Qo‘l mehnati sovg‘asi"
+    ],
+    "ru": [
+      "Кошелёк",
+      "Наручные часы",
+      "Книга",
+      "Термос",
+      "Тёплый шарф",
+      "Красивая ручка",
+      "Настольная лампа",
+      "Набор кофе",
+      "Спортивный аксессуар",
+      "Фотоальбом"
+    ],
+    "en": [
+      "Wallet",
+      "Wristwatch",
+      "Book",
+      "Thermos",
+      "Warm scarf",
+      "Quality pen",
+      "Desk lamp",
+      "Coffee set",
+      "Sports accessory",
+      "Photo album"
+    ]
+  },
+  "friend": {
+    "uz": [
+      "Qiziqarli kitob",
+      "Stol o‘yini",
+      "Termokrujka",
+      "Telefon g‘ilofi",
+      "Kundalik",
+      "Shirinliklar qutisi",
+      "Futbolka",
+      "Mini stol chirog‘i",
+      "Sovg‘a kartasi",
+      "Birgalikdagi sayr"
+    ],
+    "ru": [
+      "Кошелёк",
+      "Наручные часы",
+      "Книга",
+      "Термос",
+      "Тёплый шарф",
+      "Красивая ручка",
+      "Настольная лампа",
+      "Набор кофе",
+      "Спортивный аксессуар",
+      "Фотоальбом"
+    ],
+    "en": [
+      "Wallet",
+      "Wristwatch",
+      "Book",
+      "Thermos",
+      "Warm scarf",
+      "Quality pen",
+      "Desk lamp",
+      "Coffee set",
+      "Sports accessory",
+      "Photo album"
+    ]
+  },
+  "brother": {
+    "uz": [
+      "Sport to‘pi",
+      "Quloqchin g‘ilofi",
+      "Kitob",
+      "Konstruktor",
+      "Termos",
+      "Futbolka",
+      "Stol o‘yini",
+      "Ryukzak",
+      "Suv idishi",
+      "Rasm chizish to‘plami"
+    ],
+    "ru": [
+      "Кошелёк",
+      "Наручные часы",
+      "Книга",
+      "Термос",
+      "Тёплый шарф",
+      "Красивая ручка",
+      "Настольная лампа",
+      "Набор кофе",
+      "Спортивный аксессуар",
+      "Фотоальбом"
+    ],
+    "en": [
+      "Wallet",
+      "Wristwatch",
+      "Book",
+      "Thermos",
+      "Warm scarf",
+      "Quality pen",
+      "Desk lamp",
+      "Coffee set",
+      "Sports accessory",
+      "Photo album"
+    ]
+  },
+  "sister": {
+    "uz": [
+      "Kundalik",
+      "Kitob",
+      "Soch aksessuari",
+      "Rangli ruchkalar",
+      "Kichik sumka",
+      "Foto ramka",
+      "Pazl",
+      "Shirinliklar",
+      "Pled",
+      "Ijodiy to‘plam"
+    ],
+    "ru": [
+      "Кошелёк",
+      "Наручные часы",
+      "Книга",
+      "Термос",
+      "Тёплый шарф",
+      "Красивая ручка",
+      "Настольная лампа",
+      "Набор кофе",
+      "Спортивный аксессуар",
+      "Фотоальбом"
+    ],
+    "en": [
+      "Wallet",
+      "Wristwatch",
+      "Book",
+      "Thermos",
+      "Warm scarf",
+      "Quality pen",
+      "Desk lamp",
+      "Coffee set",
+      "Sports accessory",
+      "Photo album"
+    ]
+  },
+  "teacher": {
+    "uz": [
+      "Chiroyli kundalik",
+      "Sifatli ruchka",
+      "Kitob",
+      "Choy yoki qahva to‘plami",
+      "Stol organizatori",
+      "Gul",
+      "Tabriknoma",
+      "Kitob belgilagich",
+      "Termokrujka",
+      "Sovg‘a savatchasi"
+    ],
+    "ru": [
+      "Кошелёк",
+      "Наручные часы",
+      "Книга",
+      "Термос",
+      "Тёплый шарф",
+      "Красивая ручка",
+      "Настольная лампа",
+      "Набор кофе",
+      "Спортивный аксессуар",
+      "Фотоальбом"
+    ],
+    "en": [
+      "Wallet",
+      "Wristwatch",
+      "Book",
+      "Thermos",
+      "Warm scarf",
+      "Quality pen",
+      "Desk lamp",
+      "Coffee set",
+      "Sports accessory",
+      "Photo album"
+    ]
+  }
+}
